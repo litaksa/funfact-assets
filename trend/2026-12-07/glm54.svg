@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+  <rect width="1080" height="1350" fill="#0b1c2d"/>
+  <rect width="1080" height="16" fill="#3dd6c6"/>
+  <text x="72" y="108" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="600" fill="#3dd6c6">AMAZON BEDROCK  ·  4 DEC 2026</text>
+  <text x="72" y="186" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="800" fill="#f4f7fb">Z.ai&#x2019;s GLM 5.4 is now generally</text>
+  <text x="72" y="256" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="800" fill="#f4f7fb">available on Bedrock</text>
+  <text x="72" y="364" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" fill="#3dd6c6">1M / 128K</text>
+  <text x="72" y="422" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="500" fill="#f4f7fb">token context window and maximum output tokens.</text>
+  <text x="72" y="530" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" fill="#3dd6c6">Loop Transformer</text>
+  <text x="72" y="588" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="500" fill="#f4f7fb">28 layers of the GLM-5 base, run twice.</text>
+  <text x="72" y="636" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="500" fill="#f4f7fb">750B-parameter scale without adding parameters.</text>
+  <text x="72" y="744" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" fill="#3dd6c6">Low / High / Highest</text>
+  <text x="72" y="802" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="500" fill="#f4f7fb">reasoning settings so you can trade latency and</text>
+  <text x="72" y="850" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="500" fill="#f4f7fb">tokens against task difficulty.</text>
+  <line x1="72" y1="1202" x2="1008" y2="1202" stroke="#3dd6c6" stroke-width="3"/>
+  <text x="72" y="1248" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#9bb0c3">Source: AWS What&#x2019;s New, 4 Dec 2026. Available to eligible enterprise</text>
+  <text x="72" y="1284" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#9bb0c3">customers.</text>
+  <text x="1008" y="1310" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="600" fill="#3dd6c6" text-anchor="end">kuncilulus</text>
+</svg>
