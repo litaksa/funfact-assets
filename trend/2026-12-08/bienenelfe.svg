@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+  <rect width="1080" height="1350" fill="#14120c"/>
+  <rect width="1080" height="16" fill="#f0c75e"/>
+  <text x="72" y="108" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="600" fill="#f0c75e">ALEPH ALPHA x OPPER  ·  7 DEC 2026</text>
+  <text x="72" y="186" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="800" fill="#fbf6ea">Bienenelfe 1.1 is now one</text>
+  <text x="72" y="254" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="800" fill="#fbf6ea">API key away</text>
+  <text x="72" y="362" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="700" fill="#f0c75e">75B, Apache 2.0</text>
+  <text x="72" y="420" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="500" fill="#fbf6ea">open weights, but a hosted API was reserved for Aleph</text>
+  <text x="72" y="468" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="500" fill="#fbf6ea">Alpha customers until today.</text>
+  <text x="72" y="576" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="700" fill="#f0c75e">German + English</text>
+  <text x="72" y="634" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="500" fill="#fbf6ea">trained to reason in German. Opper in Stockholm,</text>
+  <text x="72" y="682" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="500" fill="#fbf6ea">servers in Germany.</text>
+  <text x="72" y="790" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="700" fill="#f0c75e">Free for one week</text>
+  <text x="72" y="848" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="500" fill="#fbf6ea">then standard rates apply. Opper is the first gateway</text>
+  <text x="72" y="896" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="500" fill="#fbf6ea">to offer it.</text>
+  <line x1="72" y1="1202" x2="1008" y2="1202" stroke="#f0c75e" stroke-width="3"/>
+  <text x="72" y="1248" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#b8aa8c">Source: Aleph Alpha announcement, 7 Dec 2026.</text>
+  <text x="1008" y="1310" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="600" fill="#f0c75e" text-anchor="end">kuncilulus</text>
+</svg>
