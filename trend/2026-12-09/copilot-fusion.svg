@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<rect width="1080" height="1350" fill="#0d1117"/>
+<rect width="1080" height="16" fill="#58a6ff"/>
+<text x="72" y="110" font-family="Poppins, Arial, sans-serif" font-size="30" font-weight="600" fill="#58a6ff">GITHUB COPILOT  ·  7 DEC 2026</text>
+<text x="72" y="190" font-family="Poppins, Arial, sans-serif" font-size="56" font-weight="800" fill="#f0f6fc">Copilot Fusion is generally</text>
+<text x="72" y="260" font-family="Poppins, Arial, sans-serif" font-size="56" font-weight="800" fill="#f0f6fc">available</text>
+<text x="72" y="350" font-family="Poppins, Arial, sans-serif" font-size="52" font-weight="700" fill="#58a6ff">Standard / High / Max</text>
+<text x="72" y="414" font-family="Poppins, Arial, sans-serif" font-size="34" font-weight="500" fill="#f0f6fc">pick an effort level. For every turn it chooses models</text>
+<text x="72" y="462" font-family="Poppins, Arial, sans-serif" font-size="34" font-weight="500" fill="#f0f6fc">and how hard each should think.</text>
+<text x="72" y="538" font-family="Poppins, Arial, sans-serif" font-size="52" font-weight="700" fill="#58a6ff">Cascade when it pays</text>
+<text x="72" y="602" font-family="Poppins, Arial, sans-serif" font-size="34" font-weight="500" fill="#f0f6fc">an efficient model drafts, a judge scores it, a stronger</text>
+<text x="72" y="650" font-family="Poppins, Arial, sans-serif" font-size="34" font-weight="500" fill="#f0f6fc">model repairs what falls short.</text>
+<text x="72" y="726" font-family="Poppins, Arial, sans-serif" font-size="52" font-weight="700" fill="#58a6ff">Index rank #1</text>
+<text x="72" y="790" font-family="Poppins, Arial, sans-serif" font-size="34" font-weight="500" fill="#f0f6fc">GitHub says Fusion Max leads the Artificial Analysis</text>
+<text x="72" y="838" font-family="Poppins, Arial, sans-serif" font-size="34" font-weight="500" fill="#f0f6fc">Coding Agent Index.</text>
+<line x1="72" y1="1202" x2="1008" y2="1202" stroke="#58a6ff" stroke-width="3"/>
+<text x="72" y="1240" font-family="Poppins, Arial, sans-serif" font-size="26" fill="#8b949e">Source: GitHub blog, 7 Dec 2026. Available on all Copilot plans.</text>
+<text x="1008" y="1310" text-anchor="end" font-family="Poppins, Arial, sans-serif" font-size="26" font-weight="600" fill="#58a6ff">kuncilulus</text>
+</svg>
